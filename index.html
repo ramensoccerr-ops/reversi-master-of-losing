@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>リバーシ最弱王 サポート</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1B2B1F;
+      color: #F5F0E0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .crown { font-size: 64px; margin-bottom: 12px; }
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+      color: #FFD700;
+      text-align: center;
+      margin-bottom: 4px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #F5F0E0;
+      opacity: 0.7;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    .card {
+      background: #2D6A4F33;
+      border: 1px solid #FFD70033;
+      border-radius: 16px;
+      padding: 28px;
+      max-width: 560px;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 18px;
+      color: #FFD700;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card p, .card li {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #F5F0E0cc;
+    }
+    .card ul { padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+    .contact-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact-link:hover { text-decoration: underline; }
+    .lang-switch {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .lang-btn {
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid #FFD70066;
+      background: transparent;
+      color: #FFD700;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .lang-btn.active { background: #FFD700; color: #1B2B1F; font-weight: bold; }
+    .ja-content, .en-content { display: none; }
+    .ja-content.active, .en-content.active { display: block; }
+    footer {
+      margin-top: 40px;
+      font-size: 12px;
+      color: #F5F0E066;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="crown">👑</div>
+  <h1>リバーシ最弱王</h1>
+  <p class="subtitle">Reversi Master of Losing</p>
+
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('ja')">日本語</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- 日本語コンテンツ -->
+  <div class="ja-content active">
+    <div class="card">
+      <h2>📖 遊び方</h2>
+      <ul>
+        <li>通常のリバーシと同じルールで石を置きます</li>
+        <li>ゲーム終了時、<strong style="color:#FFD700">石の枚数が少ない方が勝ち！</strong></li>
+        <li>コンピュータもわざと負けようとしてきます</li>
+        <li>うまく負けて「最弱王」の称号を目指しましょう</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>❓ よくある質問</h2>
+      <ul>
+        <li><strong>Q. 石が増えてしまいます</strong><br>
+          A. 相手の石を最小限しか返せない場所に置くのがコツです。角・辺の近くは避けましょう。</li>
+        <li style="margin-top:12px"><strong>Q. 1手戻すとは？</strong><br>
+          A. 広告を視聴することで直前の2手（自分＋CPU）を取り消せます。1ゲームにつき3回まで使用可能です。</li>
+        <li style="margin-top:12px"><strong>Q. 広告を消したい</strong><br>
+          A. 設定画面から「広告を削除」を購入することで全ての広告が非表示になります。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>✉️ お問い合わせ</h2>
+      <p>ご不明な点やバグの報告はこちらからお願いします。</p>
+      <a class="contact-link" href="mailto:ramen.soccerr@gmail.com">ramen.soccerr@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- English content -->
+  <div class="en-content">
+    <div class="card">
+      <h2>📖 How to Play</h2>
+      <ul>
+        <li>Place stones following standard Reversi rules</li>
+        <li><strong style="color:#FFD700">Fewer stones at the end = you win!</strong></li>
+        <li>The CPU also tries its best to lose</li>
+        <li>Out-lose the CPU to earn the title of "Master of Losing"</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>❓ FAQ</h2>
+      <ul>
+        <li><strong>Q. My stones keep increasing</strong><br>
+          A. Try to place stones where you flip as few as possible. Avoid corners and edges.</li>
+        <li style="margin-top:12px"><strong>Q. What is the Undo feature?</strong><br>
+          A. Watch an ad to undo the last 2 moves (yours + CPU's). Available up to 3 times per game.</li>
+        <li style="margin-top:12px"><strong>Q. How to remove ads?</strong><br>
+          A. Purchase "Remove Ads" in the Settings screen to permanently hide all ads.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>✉️ Contact</h2>
+      <p>For questions or bug reports, please contact us.</p>
+      <a class="contact-link" href="mailto:ramen.soccerr@gmail.com">ramen.soccerr@gmail.com</a>
+    </div>
+  </div>
+
+  <footer>© 2026 Reversi Master of Losing. All rights reserved.</footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.ja-content, .en-content').forEach(c => c.classList.remove('active'));
+      document.querySelector('.' + lang + '-content').classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
